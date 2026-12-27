@@ -6,7 +6,13 @@ import '@fontsource-variable/manrope'
 import Globe from './Globe'
 import './style.css'
 
-const links=['Home','About','Projects','Expertise','Experience']
+const links=['Home','About','Value','Projects','Expertise','Experience']
+const strengths=[
+ [Users,'Systems analysis','I map how people work, where decisions happen and what slows teams down. I use that understanding to define what the software needs to do and who needs access.'],
+ [Layers,'Full-stack engineering','I design interfaces, APIs and data models together so that the rules users see on screen match how the system validates and stores their data.'],
+ [Database,'Data quality and automation','I build workflows that process large volumes of data, flag inconsistencies and route exceptions for review. That helps teams focus on the cases that need their judgment.'],
+ [Cloud,'Resilient infrastructure','I design for interruptions in connectivity and plan how services recover and synchronize data. I weigh reliability, operating costs and the team’s capacity to maintain the system.']
+]
 const projects=[
  ['INEC Recruitment Examination','Recruitment','The recruitment exercise involved about one million applicants and 50,000 shortlisted candidates. My work covered bulk data validation, examination cards, QR code accreditation and dashboards for tracking card printing.'],
  ['Clinical Examination System (CAOSCE)','Healthcare','How do you run practical assessments when connectivity is unreliable? Local examination agents handle sessions at the centre and synchronize with cloud services. Examiners and candidates have separate portals.'],
@@ -51,6 +57,19 @@ function App(){
  <div className="stats">{[[BriefcaseBusiness,'7+','Years of experience'],[Layers,'11','Selected projects'],[Landmark,'6','Institutions served'],[Users,'~1M','INEC applicants']].map(([Icon,num,label])=><div key={label}><Icon/><div><strong>{num}</strong>{label}</div></div>)}</div>
  </section>
  <section id="About"><div><small>About me</small><h2>Beyond the code<b>.</b></h2><p>I’m Dubem, also known as Mighty Eagle. I started with computer engineering and went on to study information technology. What keeps me building is a simple question. Where could a better system make someone’s work easier?</p><p>Through Mighty Eagle Tech Ltd, I’m exploring that question in education and public service. I also speak about leadership and personal growth, and serve through music ministry.</p></div><div className="portrait"><img src={portrait} alt="Dubem Eagle Ikechukwu" width="960" height="1440" loading="lazy" /></div></section>
+ <section id="Value">
+  <small>Core competencies</small>
+  <h2>What I bring to the table<b>.</b></h2>
+  <div className="grid strengths">
+   {strengths.map(([Icon,title,description])=>(
+    <article key={title}>
+     <Icon aria-hidden="true"/>
+     <h3>{title}</h3>
+     <p>{description}</p>
+    </article>
+   ))}
+  </div>
+ </section>
  <section id="Projects"><small>Portfolio</small><h2>Selected projects<b>.</b></h2>
  {projects.slice(0,all?projects.length:4).map(([name,type,desc],index)=><details key={name}><summary><b>{String(index+1).padStart(2,'0')}</b>{name}<span>{type}</span><Plus/></summary><p>{desc}</p></details>)}
  <button className="outline more" onClick={()=>show(!all)}>{all?'Show fewer':'Show all 11 projects'}</button></section>

@@ -82,3 +82,11 @@ dialog::backdrop{background:white}
  #About{grid-template-columns:1fr;gap:32px}
  .portrait{width:min(95%,340px);justify-self:center}
 }
+
+@media(min-width:761px){
+ .grid.strengths{grid-template-columns:repeat(2,1fr)}
+}
+.strengths article{display:grid;grid-template-columns:auto 1fr;gap:12px 16px;align-content:start}
+.strengths h3,.strengths p{margin:0}
+.strengths p{grid-column:2}
+@media(max-width:520px){.strengths p{grid-column:1/-1}}
