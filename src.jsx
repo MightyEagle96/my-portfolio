@@ -50,13 +50,13 @@ function App(){
  <div><small>Hi, I’m</small>
  <h1>Dubem Eagle<br/>Ikechukwu<b>.</b></h1>
  <strong>Software Engineer <i/> Cloud Engineer</strong>
- <p>I build software and cloud infrastructure that help public institutions run large-scale exams and simplify everyday operations.</p>
+ <p>I turn complex workflows into software that’s easy to use and built to scale. I design the APIs, build the interfaces and manage the cloud infrastructure behind them.</p>
  <div className="actions"><a href="#Projects">View projects <ArrowRight size={19}/></a><a href="#About"><UserRound size={18}/>About me</a></div></div>
  <Globe/>
  </div>
  <div className="stats">{[[BriefcaseBusiness,'7+','Years of experience'],[Layers,'11','Selected projects'],[Landmark,'6','Institutions served'],[Users,'~1M','INEC applicants']].map(([Icon,num,label])=><div key={label}><Icon/><div><strong>{num}</strong>{label}</div></div>)}</div>
  </section>
- <section id="About"><div><small>About me</small><h2>Beyond the code<b>.</b></h2><p>I’m Dubem, also known as Mighty Eagle. I started with computer engineering and went on to study information technology. What keeps me building is a simple question. Where could a better system make someone’s work easier?</p><p>Through Mighty Eagle Tech Ltd, I’m exploring that question in education and public service. I also speak about leadership and personal growth, and serve through music ministry.</p></div><div className="portrait"><img src={portrait} alt="Dubem Eagle Ikechukwu" width="960" height="1440" loading="lazy" /></div></section>
+ <section id="About"><div><small>About me</small><h2>Beyond the code<b>.</b></h2><p>I’m Dubem, also known as Mighty Eagle. I started with computer engineering and went on to study information technology. What keeps me building is a simple question. Where could a better system make someone’s work easier?</p><p>I’ve worked on consulting teams serving education and healthcare organizations, electoral bodies and research agencies.</p><p>Alongside my work at Mighty Eagle Tech Ltd, I speak about leadership and personal growth, and serve through music ministry.</p></div><div className="portrait"><img src={portrait} alt="Dubem Eagle Ikechukwu" width="960" height="1440" loading="lazy" /></div></section>
  <section id="Value">
   <small>Core competencies</small>
   <h2>What I bring to the table<b>.</b></h2>
