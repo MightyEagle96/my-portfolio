@@ -1,3 +1,4 @@
+import portrait from "./dubem.webp"
 import {createRoot} from 'react-dom/client'
 import {useState,useRef,useEffect} from 'react'
 import {Menu,X,ArrowUpRight,ArrowRight,UserRound,FileText,BriefcaseBusiness,Layers,Landmark,Users,Plus,Printer,Monitor,Server,Cloud,Database} from 'lucide-react'
@@ -49,7 +50,7 @@ function App(){
  </div>
  <div className="stats">{[[BriefcaseBusiness,'7+','Years of experience'],[Layers,'11','Selected projects'],[Landmark,'6','Institutions served'],[Users,'~1M','INEC applicants']].map(([Icon,num,label])=><div key={label}><Icon/><div><strong>{num}</strong>{label}</div></div>)}</div>
  </section>
- <section id="About"><small>About me</small><h2>Beyond the code<b>.</b></h2><p>I’m Dubem, also known as Mighty Eagle. I started with computer engineering and went on to study information technology. What keeps me building is a simple question. Where could a better system make someone’s work easier?</p><p>Through Mighty Eagle Tech Ltd, I’m exploring that question in education and public service. I also speak about leadership and personal growth, and serve through music ministry.</p></section>
+ <section id="About"><div><small>About me</small><h2>Beyond the code<b>.</b></h2><p>I’m Dubem, also known as Mighty Eagle. I started with computer engineering and went on to study information technology. What keeps me building is a simple question. Where could a better system make someone’s work easier?</p><p>Through Mighty Eagle Tech Ltd, I’m exploring that question in education and public service. I also speak about leadership and personal growth, and serve through music ministry.</p></div><div className="portrait"><img src={portrait} alt="Dubem Eagle Ikechukwu" width="960" height="1440" loading="lazy" /></div></section>
  <section id="Projects"><small>Portfolio</small><h2>Selected projects<b>.</b></h2>
  {projects.slice(0,all?projects.length:4).map(([name,type,desc],index)=><details key={name}><summary><b>{String(index+1).padStart(2,'0')}</b>{name}<span>{type}</span><Plus/></summary><p>{desc}</p></details>)}
  <button className="outline more" onClick={()=>show(!all)}>{all?'Show fewer':'Show all 11 projects'}</button></section>

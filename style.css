@@ -73,3 +73,12 @@ header,main,dialog button{display:none}
 dialog[open]{position:static;max-height:none;width:100%;overflow:visible;border:none;padding:0}
 dialog::backdrop{background:white}
 }
+
+#About{display:grid;grid-template-columns:1fr min(36%,390px);gap:7%;align-items:center}
+#About p:last-child{margin-bottom:0}
+.portrait{border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:#e2f2ef;box-shadow:9px 9px 0 -2px var(--bg),9px 9px 0 -1px #54efbf88}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 44%;mix-blend-mode:multiply}
+@media(max-width:760px){
+ #About{grid-template-columns:1fr;gap:32px}
+ .portrait{width:min(95%,340px);justify-self:center}
+}
